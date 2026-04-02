@@ -11,20 +11,21 @@ const EnterpriseDashboard = () => {
     const [consensus, setConsensus] = useState(null);
     const [loading, setLoading] = useState(false);
 
+    const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
     const handleObjectSelect = (id) => setSelectedObject(id);
 
     const handleInquiry = async (e) => {
         if (e) e.preventDefault();
         setLoading(true);
         try {
-            const queryRes = await fetch('http://localhost:8000/query', {
+            const queryRes = await fetch(`${API_BASE}/query`, {
                 method: 'POST', headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ query, spatial_focus: selectedObject })
             });
             const queryData = await queryRes.json();
             setResponse(queryData);
-
-            const debateRes = await fetch('http://localhost:8000/debate', {
+    
+            const debateRes = await fetch(`${API_BASE}/debate`, {
                 method: 'POST', headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
                     query, spatial_focus: selectedObject,
