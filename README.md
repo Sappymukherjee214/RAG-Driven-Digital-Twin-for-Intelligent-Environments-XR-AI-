@@ -58,7 +58,7 @@ The V-Vanguard interface is designed for **High-Stakes Industrial Decision Makin
 
 ### 🖼️ System Output (Live Implementation)
 
-![Enterprise Dashboard Hub - True System Capture](file:///C:/Users/DELL/.gemini/antigravity/brain/7a66ec6b-1da7-4c89-86e7-c78eaceb729f/media__1775106702449.png)
+![Enterprise Dashboard Hub - True System Capture](docs/images/media__1775106702449.png)
 
 ---
 
@@ -73,7 +73,7 @@ For academic reproducibility, we provide the **Digital_Twin_Research_Master.py**
 
 ### 🖼️ Logic Engine Output (Verifiable Results)
 
-![Research Engine Command-Line Output - True Console Capture](file:///C:/Users/DELL/.gemini/antigravity/brain/7a66ec6b-1da7-4c89-86e7-c78eaceb729f/media__1775106911548.png)
+![Research Engine Command-Line Output - True Console Capture](docs/images/media__1775106911548.png)
 
 ---
 
