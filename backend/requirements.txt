@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+networkx
+numpy
+pandas
+requests
+kagglehub
+pydantic
+python-multipart
